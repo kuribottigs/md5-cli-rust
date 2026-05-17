@@ -1,0 +1,9 @@
+[package]
+name = "md5-cli"
+edition = "2024"
+version.workspace = true
+authors.workspace = true
+description.workspace = true
+
+[dependencies]
+md5_core = { path = "../core" }
